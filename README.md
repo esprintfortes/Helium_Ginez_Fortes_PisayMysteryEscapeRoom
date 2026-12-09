@@ -1,20 +1,10 @@
-# 🔐 Pisay Mystery Escape Room
+# Pisay Mystery Escape Room
 
 A Python-based interactive text adventure and escape room game inspired by Philippine Science High School (PSHS). Players must solve a series of logic, cipher, and vault puzzles to unlock clues and escape the room.
 
-## 🧩 Overview
+## Overview
 
 **Pisay Mystery Escape Room** challenges players to think critically through modular, stage-based puzzles. Using object-oriented programming in Python, the game tracks player progress through various puzzle types until the final escape condition is met.
-
-## ✨ Features
-
-* **Modular Puzzle System:** Distinct challenge modules covering ciphers, logic problems, and code vaults.
-* **Interactive Game Loop:** Guided command-line gameplay managed by a central game system.
-* **Instant Feedback:** Automated answer checking to guide players as they crack each stage.
-
-## 🛠️ Tech Stack
-
-* **Language:** Python 3 (built with standard Python libraries—no external installations required)
 
 ### Installation & Running the Game
 1. Clone the repository.
