@@ -12,28 +12,19 @@ class CodeVault(EscapePuzzle):
         print("3. Number of puzzles before this vault.")
 
     def check_answer(self, user_answer):
-        if self.get_status():
-            print("Puzzle already solved!")
+        if self.get_status() or self.is_locked_out():
             return False
 
-        if self.is_locked_out():
-            print("Puzzle is locked out!")
-            return False
-
-        user_answer = user_answer.strip()
+        user_answer = str(user_answer.strip())
 
         if len(user_answer) != 4 or not user_answer.isdigit():
             self.record_attempt()
+            return False
              
-        elif self.is_correct(int(user_answer)):
-            self.mark_solved()
-            return True
+        if self.is_correct(user_answer):
+                    self.mark_solved()
+                    return True
+        
         else:
             self.record_attempt()
-
-        if self.is_locked_out():
-                print("You have used all three attempts.")
-        else:
-                print("Attempts remaining:", 3 - self.get_attempts())
-
-        return False
+            return False
